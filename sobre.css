@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+   --fundo-cinema:  #0b0b0d; /* escuro estilo cinema */
+
+    --cinza-escuro: #1e1e24; /*Cinza escuro geek */
+
+    --laranja: #ff4500; /* laranja padrão de quadrinhos */
+
+    --brilho: #ffcc00; /* para mudar de cor  */
+    
+}
+
+html, body{
+    height: 100%;
+}
+
+body{
+    background-color: var(--fundo-cinema);
+    display: flex;         
+    flex-direction: column;
+}
+
+main{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu{
+    position: sticky;
+    top: 0;
+    padding: 20px; 
+    background-color: var(--cinza-escuro);
+    text-align: center;
+    z-index: 100;
+    opacity: 1;
+}
+
+.link{
+    color: var(--laranja);
+    text-decoration: none;
+    font-family: "Bitcount Single";
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    margin: 0 20px;
+    transition: .3s;
+}
+
+.link:hover{
+    color: var(--brilho)
+}
+
+.div{
+    padding: 2rem;
+    font-family: "Bitcount Single";
+    color: var(--laranja);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    flex: 1;    
+}
+
+.h1{
+    transition: .3s;
+}
+
+.h1:hover{
+    color: var(--brilho);
+}

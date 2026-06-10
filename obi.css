@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel&family=Orbitron&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    --areia: #D9B382;
+    --dourado: #C89B5A;
+    --laranja-sol: #E67E22;
+    --ambar: #F4B942;
+
+    --marrom: #8B6B43;
+    --marrom-escuro: #5C4033;
+
+    --azul-jedi: #4DA6FF;
+
+    --texto: #F5E6C8;
+    --fundo: #1A1714;
+}
+
+body{
+    background-image: 
+        linear-gradient(
+            to right,
+            rgba(0,0,0,0.9) 0%,
+            rgba(0,0,0,0.6) 40%,
+            rgba(0,0,0,0.1) 100%
+        ),
+        url("obi-wan2.png"),
+        url("Tatooine.jpg");
+
+    background-size: 
+        cover,
+        contain,
+        cover;
+
+    background-position: 
+        center,
+        right +40px bottom -40px,
+        center;
+
+    background-repeat: no-repeat;
+    min-height: calc(100vh);
+
+}
+
+.menu{
+    position: sticky;
+    top: 0;
+    padding: 20px; 
+    text-align: center;
+    z-index: 100;
+    opacity: 1;
+    transition: 0.5;
+}
+
+
+
+.link{
+    color: var(--texto);
+    text-decoration: none;
+    font-family: "Bitcount Single";
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    margin: 0 20px;
+    opacity: 1;
+    transition: .3s;
+}
+
+.link:hover{
+    color: var(--azul-jedi);
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: var(--texto);
+    font-family: "cinzel";
+    
+}
